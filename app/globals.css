@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #427fc7; /* 明るめの紺1色で統一 */
+  color: #f1f5f9;
+  font-family: "Inter", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin-inline: auto;
+}
+
+.section-title {
+  font-size: clamp(1.6rem, 2vw, 2.1rem);
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.section-description {
+  margin-top: 0.8rem;
+  color: rgba(241, 245, 249, 0.9);
+  line-height: 1.8;
+}
